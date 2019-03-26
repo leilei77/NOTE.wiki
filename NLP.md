@@ -1,10 +1,10 @@
 # Language Model
-I want to train language models for both general domain and in-domain so that to sample out training data. There're several language model toolkits working with Moses. 
+I want to train language models for both general domain and in-domain in order to sample out training data. There're several language model toolkits working with Moses. 
 [MOSES-Building a Language Model](http://www.statmt.org/moses/?n=FactoredTraining.BuildingLanguageModel#ntoc20)
-SRILM is said to be more regularized, while KenLM is said to be faster and easier. So I decide to try KenLM.
+SRILM is said to be more regularized, while KenLM is said to be faster and easier. So I decided to try KenLM.
 ## KenLM
 [KenLM](https://kheafield.com/code/kenlm/)
-It's said to be better to use ./bjam to compile but I don't know how. So I just followed the instruction on the main page of KenLM.
+It's said better to use ./bjam to compile but I don't know how. So I just followed the instruction on the main page of KenLM.
 1. Install   
 I created an environment kenlm first.  
 I just installed all packages mentioned on main page, not the dependencies page. It's said that for query only, ./compile_query_only.sh is OK, but I haven't tried that.  
