@@ -20,7 +20,7 @@ cmake ..
 make -j2  
 2. Train  
 usr@host:~/kenlm$ build/bin/lmplz -o 3 --verbose_header --text /training_data --arpa /training_result.arpa  
-3.Test  
+3. Test  
 usr@host:~/kenlm$ build/bin/query /training_result.arpa -v sentence < /test_data > /test_result
 
 
