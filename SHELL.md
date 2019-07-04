@@ -21,4 +21,29 @@ scp -r usr@server:/path/filename /path/local_destination
 File: 
 scp /path/local_filename usr@server:/path 
 File: 
-scp -r /path/local_filename usr@server:/path
+scp -r /path/local_filename usr@server:/path 
+
+# Unzip 
+1. tar.gz 
+tar -zcvf xxxx.tar.gz directory 
+tar -zxvf xxxx.tar.gz 
+2. tar.bz2 
+tar -jcvf xxxx.tar.bz2 directory 
+tar -jxvf xxxx.tar.bz2 
+3. tar.xz 
+tar -Jcvf xxxx.tar.xz directory 
+tar -Jxvf xxxx.tar.xz 
+4. tar 
+tar -cvf xxxx.tar directory 
+tar -xvf xxxx.tar 
+5. zip 
+zip -r xxxx.zip directory 
+unzip xxxx.zip 
+ 
+c: create new tar file 
+v: verbose 
+f: filename 
+x: extract(unzip) 
+z: gz 
+j: bz2 
+J: xz
