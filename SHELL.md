@@ -12,12 +12,12 @@ cd volumes
 ls then you can see Mobile HD files 
 
 # scp
-1. Download 
+1. Download  
 File: 
 scp usr@server:/path/filename /path/local_destination 
 Directory: 
 scp -r usr@server:/path/filename /path/local_destination
-2. Upload 
+2. Upload  
 File: 
 scp /path/local_filename usr@server:/path 
 File: 
