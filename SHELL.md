@@ -14,29 +14,29 @@ cd volumes
 ls then you can see Mobile HD files 
 
 ## 压缩/解压缩(zip/unzip)
-1. tar.gz 
+1. tar.gz  
 tar -zcvf xxxx.tar.gz directory 
 tar -zxvf xxxx.tar.gz 
-2. tar.bz2 
+2. tar.bz2  
 tar -jcvf xxxx.tar.bz2 directory 
 tar -jxvf xxxx.tar.bz2 
-3. tar.xz 
+3. tar.xz  
 tar -Jcvf xxxx.tar.xz directory 
 tar -Jxvf xxxx.tar.xz 
-4. tar 
+4. tar  
 tar -cvf xxxx.tar directory 
 tar -xvf xxxx.tar 
-5. zip 
+5. zip  
 zip -r xxxx.zip directory 
 unzip xxxx.zip 
  
-c: create new tar file 
-v: verbose 
-f: filename 
-x: extract(unzip) 
-z: gz 
-j: bz2 
-J: xz
+c: create new tar file  
+v: verbose  
+f: filename  
+x: extract(unzip)  
+z: gz  
+j: bz2  
+J: xz 
 
 # 服务器/文件传输(server/file transfer)
 ## scp 文件传输
