@@ -7,10 +7,16 @@ awk 'NR%3==2' file
 awk 'NR%3==0' file  
 
 # 文件/路径(file/directory)
+## 常用 
+command | function | example  
+-|-|-  
+mkdir | 创建目录 | mkdir dirname
+rmkdir | 删除目录 | rmdir dirname
+
 ## 移动硬盘路径(Get into Mobile HD) 
-cd ../ 
-cd ../ 
-cd volumes 
+cd ../  
+cd ../  
+cd volumes  
 ls then you can see Mobile HD files 
 
 ## 压缩/解压缩(zip/unzip)
