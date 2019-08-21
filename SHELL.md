@@ -85,15 +85,15 @@ J: xz
 # 服务器/文件传输(server/file transfer)
 ## scp 文件传输
 1. Download  
-File: 
-scp usr@server:/path/filename /path/local_destination 
-Directory: 
-scp -r usr@server:/path/filename /path/local_destination
+File:   
+scp usr@server:/path/filename /path/local_destination   
+Directory:   
+scp -r usr@server:/path/filename /path/local_destination   
 2. Upload  
-File: 
-scp /path/local_filename usr@server:/path 
-File: 
-scp -r /path/local_filename usr@server:/path 
+File:   
+scp /path/local_filename usr@server:/path   
+Directory:   
+scp -r /path/local_filename usr@server:/path   
 
 # 权限/进程/其他
 ## 权限
