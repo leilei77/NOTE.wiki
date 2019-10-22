@@ -94,6 +94,48 @@ File:
 scp /path/local_filename usr@server:/path   
 Directory:   
 scp -r /path/local_filename usr@server:/path   
+ 
+## rsync 文件传输/备份 
+参数：  
+-v, --verbose 详细输出  
+-z, --zip 传输过程压缩 
+-q, --quiet 精简输出  
+-c, --checksum 强制对文件传输进行校验  
+-a, --archive 等于-rlptgoD，保留原时间信息，用户信息等，包含-r 递归传输  
+-r, --recursive 对子目录递归传输  
+-R, --relative 使用相对路径  
+-u, --update 跳过在目标路径有更新的文件，时间戳晚于原路径时间戳的同名文件  
+-P, --progress 显示传输进度  
+ 
+1.本机同步  
+rsync -zvr dir1 dir2 （时间戳会变） 
+rsync -azv dir1 dir2 (文件时间等信息不变)  
+2.本地到远端  
+rsync -avz localdir usr@remote:/remotedir  
+3.远程到本地  
+rsync -avz usr@remote:/remotedir localdir  
+4.执行远程shell文件 -e  
+rsync -avz -e ssh usr@remote:/remotedir localdir  
+5.不覆盖目标端有更改的文件 -u  
+rsync -azvu usr@remote:/remotedir localdir  
+6.只同步目录tree structure, 不同步文件 -d  
+rsync -vd usr@remote:/remotedir localdir  
+7.查看传输进度 -P  
+rsync -azvP usr@remote:/remotedir localdir  
+8.删除原路径不存在，但目标路径存在的文件 --delete  
+rsync -azv --delete usr@remote:/remotedir localdir  
+9.目标路径不创建新文件，只更新已经存在的文件 --existing  
+rsync -azv --existing usr@remote:/remotedir localdir  
+10.查看原路径和目标路径之间的变更 i  
+rsync -azvi usr@remote:/remotedir localdir  
+11.在文件传输中包含和排除特定的文件或者目录
+rsync -azv --include 'P*' --exclude '*' usr@remote:/remotedir localdir  
+12.不传输大文件  
+rsync -azv --max-size='100K' usr@remote:/remotedir localdir  
+13.传输整个文件  
+rsync只传输文件变更的模块，也可以传输整个文件，省去检查更新的部分  
+来源（https://www.cnblogs.com/kidsitcn/p/4645372.html）  
+（https://www.thegeekstuff.com/2010/09/rsync-command-examples/） 
 
 # 权限/进程/其他
 ## 权限
