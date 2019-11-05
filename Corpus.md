@@ -15,3 +15,8 @@ The Multi-Genre Natural Language Inference (MultiNLI) corpus is a crowd-sourced 
 # Wikipedia dumps  
 [WikiExtractor](https://github.com/attardi/wikiextractor)  
 WikiExtractor.py is a Python script that extracts and cleans text from a Wikipedia database dump.  
+
+# Youtube  
+[Youtube-dl](https://github.com/ytdl-org/youtube-dl)  
+youtube-dl download videos from youtube.com or other video platforms  
+
