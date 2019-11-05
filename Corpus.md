@@ -20,3 +20,6 @@ WikiExtractor.py is a Python script that extracts and cleans text from a Wikiped
 [Youtube-dl](https://github.com/ytdl-org/youtube-dl)  
 youtube-dl download videos from youtube.com or other video platforms  
 
+# Web  
+[OPUS](http://opus.nlpl.eu)  
+OPUS is a growing collection of translated texts from the web. In the OPUS project we try to convert and align free online data, to add linguistic annotation, and to provide the community with a publicly available parallel corpus. OPUS is based on open source products and the corpus is also delivered as an open content package. We used several tools to compile the current collection. All pre-processing is done automatically. No manual corrections have been carried out.  
