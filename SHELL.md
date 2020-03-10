@@ -23,6 +23,32 @@ awk 'NR%3==1' file
 awk 'NR%3==2' file  
 awk 'NR%3==0' file  
 
+## Paste 
+paste -d -s -file1 file2  
+-d 指定不同于空格或tab的分隔符，例如用：， 就是 -d:。  
+-s 将文件合并成行（行列转制） 
+- 使用标准输入， 按照指定列格式输出  
+例1:  
+`$cat file1`   
+`a`  
+`b`  
+`c`  
+`d`  
+`$cat file2`  
+`1`  
+`2`  
+`3`  
+`4`  
+`5`  
+`6`   
+`$paste -s file1 file2`  
+`a b c d`  
+`1 2 3 4 5 6`  
+例2:  
+`$paste -s file1`  
+`a b c d`  
+
+
 # 文件/路径(file/directory)
 ## 常用
 ### 目录
