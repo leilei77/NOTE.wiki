@@ -41,3 +41,31 @@ ln -s /home/user_name/anconda3/envs/mmdeteciton/libexec/gcc/x8664=condacos6-linu
 conda deactivate$  
 conda activate mmdetection$  
 gcc -v  提示gcc版本7.3.0 
+
+# 时间戳  
+查看时间戳： 
+stat file   
+修改时间戳到系统时间： 
+find /your/dir -type f -exec touch {} +   
+修改时间戳到三天前：    
+touch -d "3 days ago" file  
+linux时间同步：  
+https://www.cnblogs.com/pipci/p/12833228.html  
+
+
+# 非sudo源码安装配置环境变量  
+$ ./configure --prefix=/home/usr/.local --enable-checking=release --enable-languages=c,c++ --disable-multilib  
+$ make -j4  
+$ make clean all && make  
+
+终端export  
+$ export PATH=/home/usr/.local/bin:$PATH  
+修改/etc/profile，全部用户  
+$ export PATH=/home/usr/.local/bin:$PATH  
+$ source /etc/profile  
+修改.bashrc或者修改basic_profile, 当前用户  
+$ export PATH=/home/usr/.local/bin:$PATH  
+$ source /.bashrc  
+
+https://hpzhao.github.io/2016/07/19/非root权限源码安装GCC/  
+
