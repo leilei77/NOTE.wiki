@@ -69,3 +69,16 @@ $ source /.bashrc
 
 https://hpzhao.github.io/2016/07/19/非root权限源码安装GCC/  
 
+# 语言  
+用perl的时候报如下的错： 
+perl: warning: Falling back to the standard locale ("C").  
+perl: warning: Setting locale failed.  
+perl: warning: Please check that your locale settings:  
+
+vim ~/.bashrc  
+加上  
+export LANGUAGE="en_US.UTF-8"  
+export LANG=en_US:zh_CN.UTF-8  
+export LC_ALL=C  
+
+source ~/.bashrc  
