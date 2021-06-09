@@ -63,7 +63,7 @@ $ export PATH=/home/usr/.local/bin:$PATH
 修改/etc/profile，全部用户  
 $ export PATH=/home/usr/.local/bin:$PATH  
 $ source /etc/profile  
-修改.bashrc或者修改basic_profile, 当前用户  
+修改.bashrc或者修改bash_profile, 当前用户  
 $ export PATH=/home/usr/.local/bin:$PATH  
 $ source /.bashrc  
 
