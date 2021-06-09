@@ -82,3 +82,14 @@ export LANG=en_US:zh_CN.UTF-8
 export LC_ALL=C  
 
 source ~/.bashrc  
+
+# bashrc和bash_profile突然清空
+1. 修改~/.bashrc 解决用conda的问题  
+vim ~/.bashrc  
+export PATH=$PATH:/home/usrname/anaconda3/bin
+source ~/.bashrc
+
+2. 修改~/.bash_profile 解决ssh登陆之后需要重新source ~/.bashrc的问题  
+if [ -s ~/.bashrc ]; then  
+source ~/.bashrc;  
+fi  
