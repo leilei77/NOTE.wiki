@@ -48,6 +48,14 @@ paste -d -s -file1 file2
 `$paste -s file1`  
 `a b c d`  
 
+## sed 专题 
+function | command
+-|-
+删除开头空格 | sed 's/^\s*//g' file
+删除结尾空格 ｜ sed 's/\s*$//g' file
+删除纯空行 | sed '/^\s*$/d' file
+删除空格组成的空行 | sed '/^[  ]*$/d' file
+
 
 # 文件/路径(file/directory)
 ## 常用
