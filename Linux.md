@@ -93,3 +93,8 @@ source ~/.bashrc
 if [ -s ~/.bashrc ]; then  
 source ~/.bashrc;  
 fi  
+
+# 查看一级目录大小  
+du -lh –max-depth=1  
+或者  
+du -sh *  
